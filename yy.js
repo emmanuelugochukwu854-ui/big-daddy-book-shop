@@ -1,12 +1,12 @@
 console.log("Welcome to My Library App");
 alert("Hello! Welcome to your personal Library Manager.");
 
-function BOOKAPP() {
-  let library = ["Harry Potter", "The Hobbit", "Things Fall Apart"];
+function BIGDADDYSBOOKAPP() {
+  let library = ["The lion and jewel ", "who will be king", "The greed wife"];
 
   const option = Number(
     prompt(
-      "Please choose an operation:\n 1. View Books\n 2. Add new Books\n 3. Delete old Books\n 4. Exit"
+      "Please choose an operation:\n 1. View Books\n 2. Add new Book\n 3. Delete old Book\n 4. Exit"
     )
   );
 
@@ -41,13 +41,13 @@ function BOOKAPP() {
         library.splice(indexBook, 1);
         console.log(`"${bookToDelete}" has been deleted successfully.`);
       } else {
-        console.log("Book not found in your library!");
+        console.log("Book not found in your app!");
       }
       console.log("Updated library:", library);
       break;
 
     case 4:
-      console.log("Thank you for using the Library App. Goodbye!");
+      console.log("Thank you for using the big daddy's book App. Goodbye!");
       break;
 
     default:
@@ -55,4 +55,4 @@ function BOOKAPP() {
   }
 }
 
-BOOKAPP();
+BIGDADDYSBOOKAPP();
